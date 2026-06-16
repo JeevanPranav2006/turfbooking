@@ -1,0 +1,17 @@
+#!/bin/sh
+# Maven Wrapper Script
+# Downloads Maven automatically on first run
+
+distributionUrl="https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.6/apache-maven-3.9.6-bin.zip"
+wrapperDir="$HOME/.m2/wrapper/dists/apache-maven-3.9.6"
+mvnExecutable="$wrapperDir/apache-maven-3.9.6/bin/mvn"
+
+if [ -f "$mvnExecutable" ]; then
+  exec "$mvnExecutable" "$@"
+fi
+
+mkdir -p "$wrapperDir"
+echo "Downloading Maven 3.9.6..."
+curl -o "$wrapperDir/maven.zip" "$distributionUrl"
+unzip "$wrapperDir/maven.zip" -d "$wrapperDir" > /dev/null
+exec "$mvnExecutable" "$@"
