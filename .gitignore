@@ -1,1 +1,3 @@
 /start.ps1
+*.mv.db
+*.trace.db
