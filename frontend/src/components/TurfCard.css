@@ -1,0 +1,100 @@
+.turf-card {
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.turf-card-img-wrap {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+}
+
+.turf-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.turf-card:hover .turf-card-img {
+  transform: scale(1.06);
+}
+
+.turf-card-sport-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(8, 12, 20, 0.85);
+  backdrop-filter: blur(8px);
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: capitalize;
+  border: 1px solid var(--border-accent);
+  color: var(--accent);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.turf-card-rating {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(8, 12, 20, 0.85);
+  backdrop-filter: blur(8px);
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  border: 1px solid var(--border);
+  color: #ffd700;
+}
+
+.turf-card-body {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.turf-card-name {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.turf-card-location {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+
+.turf-card-amenities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.amenity-tag {
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  padding: 3px 10px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.turf-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: 8px;
+  border-top: 1px solid var(--border);
+}
+
+.turf-price { display: flex; align-items: baseline; gap: 2px; }
+.price-amount { font-size: 1.3rem; font-weight: 800; color: var(--accent); }
+.price-unit { font-size: 0.8rem; color: var(--text-secondary); }
